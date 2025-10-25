@@ -1,0 +1,9 @@
+pandas
+nltk
+pytz
+playwright
+GNews
+requests
+pytrends
+python-dotenv
+pygithub
